@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neumorphic Login</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Neumorphic style */
+    .neu-card {
+      background: #1e1e1e;
+      border-radius: 16px;
+      box-shadow: 8px 8px 16px #151515, -8px -8px 16px #292929;
+    }
+    .neu-input {
+      background: #1e1e1e;
+      border-radius: 12px;
+      box-shadow: inset 4px 4px 8px #151515, inset -4px -4px 8px #292929;
+      padding: 0.5rem 1rem;
+      color: #fff;
+    }
+    .neu-button {
+      background: #1e1e1e;
+      border-radius: 12px;
+      box-shadow: 6px 6px 12px #151515, -6px -6px 12px #292929;
+      color: #fff;
+      padding: 0.5rem 1rem;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .neu-button:hover {
+      box-shadow: inset 6px 6px 12px #151515, inset -6px -6px 12px #292929;
+    }
+    body {
+      background: #1e1e1e;
+      font-family: Arial, sans-serif;
+    }
+  </style>
+</head>
+<body class="flex items-center justify-center min-h-screen">
+
+  <div class="neu-card max-w-sm w-full p-6">
+    <h3 class="text-white text-xl font-bold mb-4 text-center">Login Your Account</h3>
+    <form action="/login" method="post" class="space-y-4">
+      <input type="text" placeholder="Email" name="email" class="neu-input w-full focus:outline-none">
+      <input type="password" placeholder="Password" name="password" class="neu-input w-full focus:outline-none">
+      <input type="submit" value="Login Account" class="neu-button w-full">
+    </form>
+  </div>
+
+</body>
+</html>
